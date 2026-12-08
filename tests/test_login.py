@@ -20,7 +20,7 @@ class TestLogin:
         assert inventory.get_page_title() == "Products"
 
     @allure.title("Login fails with incorrect password")
-    @allure.severity(allure.severity_level.HIGH)
+    @allure.severity(allure.severity_level.CRITICAL)
     @pytest.mark.regression
     @pytest.mark.login
     def test_invalid_password(self, login_page):
