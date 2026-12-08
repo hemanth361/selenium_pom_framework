@@ -5,6 +5,7 @@ on:
     branches: [main, develop]
   pull_request:
     branches: [main]
+  workflow_dispatch:
   schedule:
     - cron: '0 6 * * 1-5'   # Weekdays at 6 AM UTC
 
